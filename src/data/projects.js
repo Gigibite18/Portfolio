@@ -1,9 +1,9 @@
 // Home "Work" cards. Copy is verbatim from Figma 02 Work (130:36).
 // Order also drives "Next case →" in the overlay.
-export const CASE_ORDER = ['still-me', 'dear-diary', 'lumina', 'fonfon', 'orbia']
+export const CASE_ORDER = ['still-me', 'dear-diary', 'fonfon', 'lumina', 'orbia']
 
 // Only these cases are finished in Figma; the rest open a "not available yet" note.
-export const AVAILABLE = ['still-me', 'dear-diary']
+export const AVAILABLE = ['still-me', 'dear-diary', 'fonfon']
 
 export const FEATURED = {
   slug: 'still-me',
@@ -31,6 +31,19 @@ export const GRID = [
     art: 'dear-diary',
   },
   {
+    slug: 'fonfon',
+    title: 'Fonfon • Phonics that feel like play',
+    summary:
+      'An iPad game where kids aged 4 to 8 practise speech sounds with their voice. Made by a team of 5, with 20+ speech therapists.',
+    tags: ['iPad app', 'Kids', '2026'],
+    cover: {
+      src: '/images/covers/fonfon.webp',
+      alt: 'Fonfon cover: the blue FonFon mascot on an island under the "FonFon — Descubra o mundo dos sons" logo',
+    },
+    border: 'var(--dd-blue)',
+    cursor: { label: 'you', color: 'blue', x: 298, y: 266 },
+  },
+  {
     slug: 'lumina',
     title: 'Lumina • Safety, explained for kids',
     summary: 'An iOS app about child safety, made with Isadora Guerra and Rodrigo Sandler (iOS devs).',
@@ -42,18 +55,6 @@ export const GRID = [
       tint: true,
     },
     border: 'var(--dd-blue)',
-  },
-  {
-    slug: 'fonfon',
-    title: 'Fonfon • Phonics that feel like play',
-    summary: 'An iPad app that helps kids learn phonemes, designed with Antônio, iOS dev.',
-    tags: ['iPad app', 'Kids', '2026'],
-    cover: {
-      src: '/images/covers/fonfon.webp',
-      alt: 'Fonfon cover: the blue FonFon mascot on an island under the "FonFon — Descubra o mundo dos sons" logo',
-    },
-    border: 'var(--dd-blue)',
-    cursor: { label: 'you', color: 'blue', x: 298, y: 266 },
   },
   {
     slug: 'orbia',
