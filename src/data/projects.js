@@ -1,6 +1,6 @@
 // Home "Work" cards. Copy is verbatim from Figma 02 Work (130:36).
 // Order also drives "Next case →" in the overlay.
-export const CASE_ORDER = ['still-me', 'dear-diary', 'lumina', 'fonfon', 'orbia']
+export const CASE_ORDER = ['still-me', 'dear-diary', 'fonfon', 'lumina', 'orbia']
 
 // Only these cases are finished in Figma; the rest open a "not available yet" note.
 export const AVAILABLE = ['still-me', 'dear-diary', 'fonfon']
@@ -31,19 +31,6 @@ export const GRID = [
     art: 'dear-diary',
   },
   {
-    slug: 'lumina',
-    title: 'Lumina • Safety, explained for kids',
-    summary: 'An iOS app about child safety, made with Isadora Guerra and Rodrigo Sandler (iOS devs).',
-    tags: ['iOS app', 'Kids', 'Campus Mobile Winner', '2026'],
-    cover: {
-      src: '/images/covers/lumina.webp',
-      alt: 'Lumina cover: two puzzle pieces with line-drawn faces fitting together',
-      fit: { width: '100%', height: '74.22%', top: '12.89%', left: 0 },
-      tint: true,
-    },
-    border: 'var(--dd-blue)',
-  },
-  {
     slug: 'fonfon',
     title: 'Fonfon • Phonics that feel like play',
     summary:
@@ -55,6 +42,19 @@ export const GRID = [
     },
     border: 'var(--dd-blue)',
     cursor: { label: 'you', color: 'blue', x: 298, y: 266 },
+  },
+  {
+    slug: 'lumina',
+    title: 'Lumina • Safety, explained for kids',
+    summary: 'An iOS app about child safety, made with Isadora Guerra and Rodrigo Sandler (iOS devs).',
+    tags: ['iOS app', 'Kids', 'Campus Mobile Winner', '2026'],
+    cover: {
+      src: '/images/covers/lumina.webp',
+      alt: 'Lumina cover: two puzzle pieces with line-drawn faces fitting together',
+      fit: { width: '100%', height: '74.22%', top: '12.89%', left: 0 },
+      tint: true,
+    },
+    border: 'var(--dd-blue)',
   },
   {
     slug: 'orbia',
